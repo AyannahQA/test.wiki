@@ -1,14 +1,17 @@
 
 [Welcome!](https://github.com/AyannahQA/test/wiki/Welcome-to-Sendah!)
 
-[Login Page]
+Login Page
 
-	[Homepage](https://github.com/AyannahQA/test/wiki/Homepage)
+> >[Homepage](https://github.com/AyannahQA/test/wiki/Homepage)
 
 [Content Display]
-	[dashboard]
-	[users]
-	[skus]
+	
+>>  [Dashboard](https://github.com/AyannahQA/test/wiki/Dashboard)
+
+> > [Users](https://github.com/AyannahQA/test/wiki/Users)
+
+> > [SKUs](https://github.com/AyannahQA/test/wiki/SKU)
 
 [Users]
 	[addnew]
@@ -26,6 +29,6 @@
 	[edit rate]
 	[search rate]
 
-[Transaction]
+[Transaction](https://github.com/AyannahQA/test/wiki/Transactions)
 
 [Logout]
