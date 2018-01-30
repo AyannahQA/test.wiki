@@ -1,9 +1,9 @@
 
 [Welcome!](https://github.com/AyannahQA/test/wiki/Welcome-to-Sendah!)
 
-[Login Page](https://github.com/AyannahQA/test/wiki/LOGIN-PAGE)
+[Login Page]
 
-	[homepage]
+	[Homepage](https://github.com/AyannahQA/test/wiki/LOGIN-PAGE)
 
 [Content Display]
 	[dashboard]
