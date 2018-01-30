@@ -1,7 +1,7 @@
 
 [Welcome!](https://github.com/AyannahQA/test/wiki/Welcome-to-Sendah!)
 
-Login Page
+Login
 
 > >[Homepage](https://github.com/AyannahQA/test/wiki/Homepage)
 
@@ -38,4 +38,4 @@ Login Page
 
 [Transaction](https://github.com/AyannahQA/test/wiki/Transactions)
 
-[Logout]
+[Logout](https://github.com/AyannahQA/test/wiki/Logout)
