@@ -1,14 +1,14 @@
                                 
-                                                    Sendah Direct                                                                                            
+                                  Sendah Direct                                                                                            
 
 Logout   
                                                    
 
- Dashboard                                             Welcome!
+ Dashboard                           Welcome!
  
  Users
  SKU Categories
  SKUs
  Transactions
 
-                                                  Copyright 2014 Website
+                               Copyright 2014 Website
