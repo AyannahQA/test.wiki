@@ -3,7 +3,7 @@
 
 [Login Page]
 
-	[Homepage](https://github.com/AyannahQA/test/wiki/LOGIN-PAGE)
+	[Homepage](https://github.com/AyannahQA/test/wiki/Homepage)
 
 [Content Display]
 	[dashboard]
