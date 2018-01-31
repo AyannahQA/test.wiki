@@ -1,3 +1,11 @@
+## Overview
+
+------------
+
+This menu lets both the admin account and user account to put credit in their accounts.
+
+------------
+
 **Steps:**
   1. Admin
        1. Click "Users"
