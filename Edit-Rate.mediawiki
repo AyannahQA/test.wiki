@@ -1,0 +1,16 @@
+rate edit
+
+-----
+
+STEPS
+
+-Edit Rate
+
+# Click "SKUs"
+
+
+# Click "Edit" button of the selected rate
+
+# Edit all fields
+
+# Click "Update" button
