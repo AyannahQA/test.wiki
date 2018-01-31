@@ -148,18 +148,33 @@ Invalid tests
    25. Add new rate without entering Floor  amount - Failed
 
    26. Enter special characters and letters in Floor field
-Enter white spaces in Floor field.
-Enter negative amount in Floor field
-Enter negative amount in Floor field using arrow button. - Pending
-Enter multiple decimal points in floor  field. - Failed
-Enter floor amount higher than ceiling amount entered.
-Add new rate without entering Ceiling  amount - Failed
-Enter special characters and alphanumeric in Ceiling field
-Enter white spaces in Ceiling field.
-Enter negative amount in Ceiling field
-Enter negative amount in Ceiling field using arrow button. - Pending
-Enter multiple decimal points in Ceiling  field. - Failed
-Enter Ceiling amount lesser than floor amount entered. - Pending
-Enter date in "Date Effectivity" field
-Enter white spaces in Date Effectivty field.
-Enter Special Characters in Date Effectivty field.
+
+   27. Enter white spaces in Floor field.
+
+   28. Enter negative amount in Floor field
+
+   29. Enter negative amount in Floor field using arrow button. - Pending
+
+   30. Enter multiple decimal points in floor  field. - Failed
+
+   31. Enter floor amount higher than ceiling amount entered.
+
+   32. Add new rate without entering Ceiling  amount - Failed
+
+   33. Enter special characters and alphanumeric in Ceiling field
+
+   34. Enter white spaces in Ceiling field.
+
+   35. Enter negative amount in Ceiling field
+
+   36. Enter negative amount in Ceiling field using arrow button. - Pending
+
+   37. Enter multiple decimal points in Ceiling  field. - Failed
+
+   38. Enter Ceiling amount lesser than floor amount entered. - Pending
+
+   39. Enter date in "Date Effectivity" field
+
+   40. Enter white spaces in Date Effectivty field.
+
+   41. Enter Special Characters in Date Effectivty field.
