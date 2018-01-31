@@ -2,7 +2,7 @@
 
 ------
 
-This menu lets you to edit the name and file under the selected SKU Category.  
+This menu lets the user to edit the name and file under the selected SKU Category.  
 
 ------
 
