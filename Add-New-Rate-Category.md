@@ -1,2 +1,12 @@
 **Steps:**
-   1. 
+   1. Click SKU Categories
+   2. Input data from the Rate Categories form
+   3. Click "Save" button
+
+ When Adding File
+   1. Click SKU Categories
+   2. Input data from the Rate Categories form
+   3. Click "Save" button
+   4. Click recent added name of rate category on the list
+   5. Click "Choose File" button
+   6. Click "Update" button
