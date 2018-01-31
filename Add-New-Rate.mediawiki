@@ -50,6 +50,7 @@ STEPS
 -------
 
 Valid tests
+
    1. Create new rate of LOAD product. (SMART) 
       Type: Template
 
@@ -92,12 +93,73 @@ Valid tests
 
    15. Add new rate without entering Date Effectivity - Pending
 
-
-
 -------
 
 Invalid tests
-   1. 
-   2. 
-   3. 
-   4. 
+
+   1. Add new rate with empty fields - Failed
+
+   2. Add new Rate without selecting a Product. - Failed
+
+   3. Add new rate without Name, - Failed
+
+   4. Add new rate with whitespaces only on name field. - Failed
+
+   5. Add new rate over the maximum length (255) of name.  - Failed
+
+   6. Add new rate without description - Failed
+
+   7. Add new rate with whitespaces only on description field. - Failed
+
+   8. Add new rate without SKU - Failed
+
+   9. Add new rate with whitespaces only on SKU field. - Failed
+
+   10. Add new rate over the maximum length (255) of SKU.  - Failed
+
+   11. Add new rate without selecting type. - Pending
+
+   12. Add new rate without selecting charging type. - Failed
+
+   13. Add new rate without entering amount - Failed
+
+   14. Enter special characters and letters in amount field
+
+   15. Enter white spaces in amount field.
+
+   16. Enter negative amount in amount field
+
+   17. Enter negative amount in amount field by clicking arrow down. - Failed
+
+   18. Enter multiple decimal points in amount field. - Failed
+
+   19. Add new rate without entering face value
+
+   20. Enter special characters and letters  in face Value field
+
+   21. Enter white spaces in face value field.
+
+   22. Enter negative amount in face value field
+
+   23. Enter negative amount in face value field using down arrow button - Failed
+
+   24. Enter multiple decimal points in face value  field.
+
+   25. Add new rate without entering Floor  amount - Failed
+
+   26. Enter special characters and letters in Floor field
+Enter white spaces in Floor field.
+Enter negative amount in Floor field
+Enter negative amount in Floor field using arrow button. - Pending
+Enter multiple decimal points in floor  field. - Failed
+Enter floor amount higher than ceiling amount entered.
+Add new rate without entering Ceiling  amount - Failed
+Enter special characters and alphanumeric in Ceiling field
+Enter white spaces in Ceiling field.
+Enter negative amount in Ceiling field
+Enter negative amount in Ceiling field using arrow button. - Pending
+Enter multiple decimal points in Ceiling  field. - Failed
+Enter Ceiling amount lesser than floor amount entered. - Pending
+Enter date in "Date Effectivity" field
+Enter white spaces in Date Effectivty field.
+Enter Special Characters in Date Effectivty field.
