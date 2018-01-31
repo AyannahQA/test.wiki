@@ -1,6 +1,9 @@
-rate
+## Overview
+------
 
-----
+This menu lets the user to add a new SKU Rate. Both registered as admin and user account can access this feature.
+
+------
 
 STEPS
 
