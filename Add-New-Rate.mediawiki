@@ -1,0 +1,42 @@
+rate
+
+
+Steps
+
+-Add New Rate
+# Click "SKUs"
+
+# Fill-up all fields on Add New Rate form.
+
+* Fill-up ALL REQUIRED fields.
+
+** Product
+
+** Category
+
+** Sub Category
+
+** Name
+
+** Description
+
+** SKU
+
+** Type
+
+***(User)
+***(admin)
+
+** Charging Type
+
+** Amount
+
+** Face Value
+
+** Floor
+
+** Ceiling
+
+** Date Effectivity
+
+   3. Click "Save" button
