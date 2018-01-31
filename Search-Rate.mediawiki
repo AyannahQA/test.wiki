@@ -14,7 +14,7 @@ STEPS
 
 -------
 
-**Valid tests**
+*Valid tests
 
    1. Search existing rate using "category".
 
@@ -26,7 +26,7 @@ STEPS
 
 -------
 
-**Invalid tests**
+*Invalid tests
 
    1. Search existing rate using "Product".
 
