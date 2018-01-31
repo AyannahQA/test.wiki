@@ -1,3 +1,11 @@
+## Overview
+
+-------
+
+This menu lets you edit a registered user. Only admin accounts have the permission to edit an account. Both admin and user accounts are available for the admin account user to edit. The user account cannot edit their own account nor see any other account for that matter.
+
+-------
+
 **Steps:**
   1. Click Users button
   2. Click "Edit" button of the selected admin account in the "Users" page
