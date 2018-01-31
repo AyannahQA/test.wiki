@@ -1,3 +1,11 @@
+## Overview
+
+------
+
+This menu lets you to edit the name and file under the selected SKU Category.  
+
+------
+
 **Steps:**
    1. Click SKU Categories
    2. Click "Edit" button on the right side of the selected name of SKU category
