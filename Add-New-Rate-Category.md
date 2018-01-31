@@ -3,7 +3,7 @@
    2. Input data from the Rate Categories form
    3. Click "Save" button
 
- When Adding File
+ When Adding with File
    1. Click SKU Categories
    2. Input data from the Rate Categories form
    3. Click "Save" button
