@@ -1,7 +1,8 @@
-search
+Overview
 
-----
-
+------
+This menu lets user to search all SKU Rates. 
+------
 STEPS
 
 -Search Rate
