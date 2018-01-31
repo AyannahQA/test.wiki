@@ -8,7 +8,6 @@ This menu lets the user add a new SKU Rate. Both registered admin and user accou
 
 STEPS
 
--Add New Rate
 # Click "SKUs"
 
 # Fill-up all fields on Add New Rate form.
