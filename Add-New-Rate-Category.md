@@ -1,3 +1,7 @@
+**OVERVIEW**
+
+This menu lets the user to add a new SKU Categories that will be recorded on the list. Also, can add file under the new added SKU Category.
+
 **Steps:**
    1. Click SKU Categories
    2. Input data from the Rate Categories form
