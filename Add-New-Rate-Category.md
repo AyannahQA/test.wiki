@@ -2,7 +2,7 @@
 
 ------
 
-This menu lets you to add a new SKU Categories that will be recorded on the list. Also, can add file under the new added SKU Category. 
+This menu lets the user add a new SKU Categories that will be recorded on the list. Also, can add file under the new added SKU Category. 
 
 ------
 
