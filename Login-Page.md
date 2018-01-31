@@ -6,6 +6,21 @@ When a user first opens the website, the initial page they'll be directed to is 
 
 ------
 
+###  Sample Accounts:
+
+### - Admin Account
+
+> > > username: test@test.com
+
+> > > password: 12345678
+
+### - User Account
+
+> > > username: bago@qa.com
+
+> > > password: 12345678
+
+----------
 
 **Steps:**
    1. Go to URL
@@ -13,3 +28,4 @@ When a user first opens the website, the initial page they'll be directed to is 
    3. Enter Password
    4. Click "LOGIN" button
 
+-------
