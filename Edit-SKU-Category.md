@@ -2,7 +2,7 @@
 
 ------
 
-This menu lets the user to edit the name and file under the selected SKU Category.  
+This menu lets the user to edit the name and file under the selected SKU Category. Only registered admin accounts have the permission to edit SKU Categories.
 
 ------
 
