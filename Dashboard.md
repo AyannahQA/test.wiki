@@ -1,8 +1,6 @@
-                                                                  Sendah Direct
-
-Logout
+                      Sendah Direct                   Logout
  
-                                 Dashboard                           Welcome!
+Dashboard                                                                         Welcome!
  
 Users
 
