@@ -2,7 +2,7 @@ rate
 
 ----
 
-Steps
+STEPS
 
 -Add New Rate
 # Click "SKUs"
