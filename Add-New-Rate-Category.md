@@ -1,1 +1,2 @@
-rate categ
+**Steps:**
+   1. 
