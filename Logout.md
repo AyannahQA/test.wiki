@@ -1,7 +1,7 @@
 ## Overview
 -------------
 
-Clicking "Logout" logs the user out of Sendah.
+Clicking "Logout", in both admin and user accounts, logs the user out of Sendah.
 
 -------------
 
