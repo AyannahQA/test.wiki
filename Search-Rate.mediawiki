@@ -5,10 +5,53 @@ This menu lets user to search SKU Rates, all SKU Rates are visible. Both registe
 ------
 STEPS
 
--Search Rate
-
 # Click "SKUs"
 
 # Enter Category on the search field.
 
 # Click "Search" button.
+
+
+-------
+
+**Valid tests**
+
+   1. Search existing rate using "category".
+
+   2. Search existing rate using "name".
+
+   3.  Search exisitng rate using single character.
+
+   4. Search existing rate on the other page of the list using "category" - Failed
+
+-------
+
+**Invalid tests**
+
+   1. Search existing rate using "Product".
+
+   2. Search existing rate using description,
+
+   3. Search esixting rate using "sku".
+
+   4. Search existing rate using "chargingtype".
+
+   5. Search existing rate using "type".
+
+   6. Search existing rate using "amount".
+
+   7. Search existing rate using "facevalue".
+
+   8. Search existing rate using "floor".
+
+   9. Search existing rate using "ceiling".
+
+   10. Search existing rate using "effectivity-date".
+
+   11. Search rates using white spaces only.
+
+   12. Search rates with empty felds.
+
+   13. Search non exisitng rate.
+
+
