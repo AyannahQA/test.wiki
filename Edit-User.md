@@ -1,4 +1,4 @@
-Steps:
+**Steps:**
   1. Click Users button
   2. Click "Edit" button of the selected admin account in the "Users" page
   3. Edit all fields
