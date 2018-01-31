@@ -1,3 +1,11 @@
+## Overview
+
+------
+
+This menu lets the user search for the SKU Categories, all SKU Categories are visible when being searched.
+
+------
+
 **Steps:**
    1. Click SKU Categories
    2. Click search bar under "Rate Categories"
