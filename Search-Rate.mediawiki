@@ -1,7 +1,7 @@
 Overview
 
 ------
-This menu lets user to search all SKU Rates. Both registered as admin and user accounts can access this feature. 
+This menu lets user to search SKU Rates. Both registered as admin and user accounts can access this feature. 
 ------
 STEPS
 
