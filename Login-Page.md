@@ -1,3 +1,12 @@
+## OVERVIEW ##
+
+------
+   
+When a user first opens the website, the initial page they'll be directed to is the login page. Here, the user will have to login between two accounts; user account and admin account. The user will have to provide the needed credentials in order to login.
+
+------
+
+
 **Steps:**
    1. Go to URL
    2. Enter username
