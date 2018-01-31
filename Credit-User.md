@@ -2,7 +2,7 @@
 
 ------------
 
-This menu lets both the admin account and user account to put credit in their accounts.
+This menu lets both users of the admin account and user account to put credit in their accounts.
 
 ------------
 
