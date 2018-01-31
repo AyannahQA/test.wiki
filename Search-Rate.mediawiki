@@ -1,0 +1,13 @@
+search
+
+----
+
+STEPS
+
+-Search Rate
+
+# Click "SKUs"
+
+# Enter Category on the search field.
+
+# Click "Search" button.
