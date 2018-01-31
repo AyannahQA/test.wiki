@@ -2,7 +2,7 @@ Overview
 
 ------
 
-This menu lets the user add a new SKU Rate. Both registered as admin and user can access this feature.
+This menu lets the user add a new SKU Rate. Both registered admin and user accounts can access this feature.
 
 ------
 
