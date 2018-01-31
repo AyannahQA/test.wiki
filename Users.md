@@ -1,9 +1,4 @@
-                                         Sendah Direct                                   Logout   
-                                                                                                                                                                                                                
-                                             Users                                                       Add New User
+## Overview
+***
 
-                                       Search for...                                   [  Search   ]               
-Dashboard                                                    Refresh       5    \/      [ Per page ]  [ Name              ]
-Users                                                                                                 [ E-mail            ]
-     
-
+The Users menu gives the user the option to Add New User, Edit User, Credit User and Search User. Each option has their own function concerning users.
