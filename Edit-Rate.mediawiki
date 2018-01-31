@@ -1,7 +1,8 @@
-## Overview
+Overview
 
 -----
 
+This menu lets the user existing SKU Rate. Only admin accounts have the permission to edit an SKU Rate. 
 -----
 
 STEPS
