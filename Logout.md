@@ -1,10 +1,11 @@
 ## Overview
 -------------
 
-This logs you out of the page.
+Clicking "Logout" logs the user out of Sendah.
 
 -------------
 
 STEPS
 
   1. Click "Logout" button on the top right of the page
+***
