@@ -1,7 +1,9 @@
-out
+## Overview
+-------------
 
+This logs you out of the page.
 
-***
+-------------
 
 STEPS
 
