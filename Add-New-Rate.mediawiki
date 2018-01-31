@@ -45,3 +45,59 @@ STEPS
 ** Date Effectivity
 
    3. Click "Save" button
+
+
+-------
+
+Valid tests
+   1. Create new rate of LOAD product. (SMART) 
+      Type: Template
+
+   2. Create new rate of LOAD product. (GLOBE) with file input.
+      Type: Default
+
+   3. Create new rate of LOAD product with 0 value of floor and ceiling.(SUN) 
+      Type: User" - Pending
+
+   4. Add new Rate of "LOAD" product  without selecting a Category and entering Sub Category.
+
+   5. Create New Rate of SMARTMONEY product.
+      Type: Template
+ 
+   6. Create New Rate of SMARTMONEY product.
+      Type: Default
+
+   7. Create New Rate of SMARTMONEY product.
+      Type: User
+
+   8. Create New Rate of SHOPANDSEND  product.
+      Type: Template
+
+   9. Create New Rate of SHOPANDSEND  product.
+      Type: Default
+
+   10. Create New Rate of SHOPANDSEND  product.
+       Type: User
+
+   11. Add new Rate of "SHOPANDSEND" without entering category and subcategory.
+
+   12. Add new rate with maximum length of name.
+       Max length: 255
+
+   13. Add new rate with maximum length of Description 
+       Length: 256" - Pending
+
+   14. Add new rate with maximum length of SKU
+       Length: 255
+
+   15. Add new rate without entering Date Effectivity - Pending
+
+
+
+-------
+
+Invalid tests
+   1. 
+   2. 
+   3. 
+   4. 
