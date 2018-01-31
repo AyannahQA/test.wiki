@@ -29,3 +29,17 @@ When a user first opens the website, the initial page they'll be directed to is 
    4. Click "LOGIN" button
 
 -------
+
+**Valid tests**
+   1. 
+   2. 
+   3. 
+   4. 
+
+-------
+
+**Invalid tests**
+   1. 
+   2. 
+   3. 
+   4. 
