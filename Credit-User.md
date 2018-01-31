@@ -2,7 +2,7 @@
 
 ------------
 
-This menu lets both users of the admin account and user account to put credit in their accounts.
+This menu lets both users of the admin account and user account to put credit in their respective accounts.
 
 ------------
 
@@ -13,6 +13,7 @@ This menu lets both users of the admin account and user account to put credit in
        3. Select Wallet
        4. Enter Amount
        5. Click "Top-up" button
+
   2. User
        1. Click "Users
        2. Click "Credit" button of the selected user
