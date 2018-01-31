@@ -2,7 +2,7 @@
 
 ------
 
-This menu lets the user search the SKU Categories, all SKU Categories are visible when being searched. Both registered as admin and user can access this features.
+This menu lets the user search the SKU Categories, all SKU Categories are visible when being searched. Both registered admin and user accounts can access this features.
 
 ------
 
