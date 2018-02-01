@@ -12,3 +12,8 @@ This menu lets the user edit a registered user. Only admin accounts have the per
   3. Edit all fields
   4. Click "Update" button
   5. Click  edit button of the updated user to view updated details.
+
+------
+
+ Valid Parameters
+
