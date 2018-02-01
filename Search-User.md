@@ -13,7 +13,7 @@ This menu lets the admin account user to search for other registered users, both
 
 ------
 
-**Valid Parameters**
+**Valid Tests**
 
 1.    Search user using existing name
 2.    Search user name using different case format
@@ -22,7 +22,7 @@ This menu lets the admin account user to search for other registered users, both
 5.    Search user name using alphanumeric
 6.    Search User name using numeric
 
-**Invalid Parameters**
+**Invalid Tests**
 
 1.    Search user using existing I.D
 2.    Search user using name of thr deleted user
