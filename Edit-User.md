@@ -15,9 +15,11 @@ This menu lets the user edit a registered user. Only admin accounts have the per
 
 ------
 
+## Tests made using both Admin and User Accounts
+
 **Valid Tests**
 
-1.   Admin user clicks the row of the selected Admin account to edit
+1.    Admin user clicks the row of the selected Admin account to edit
 2.    Admin user clicks the row of the selected User account to edit
 3.    Admin user clicks the "Edit" button to edit an Admin account
 4.    Admin user clicks the "Edit" button to edit an User account
