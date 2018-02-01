@@ -14,6 +14,8 @@
 
 ## What does it do?
 
+Sendah provides the following services for its consumers:
+
 * Telco Loads
 * Internet 
 * Online Game Pins
