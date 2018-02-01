@@ -25,7 +25,7 @@ This menu lets both users of the admin account and user account to put credit in
 
 ------
 
-**Valid Parameters**
+**Valid Tests**
 
 1.    Admin successfully credit sendah direct wallet of user without entering sponsor
 2.    Admin successfully credit money wallet of user without entering user sponsor
@@ -41,7 +41,7 @@ This menu lets both users of the admin account and user account to put credit in
 12.    Cancel credit money wallet
 13.    Change the wallet of user to centralize
 
-**Invalid Parameters**
+**Invalid Tests**
 
 1.    Credit sendah direct wallet of user using admin type user with no wallet
 2.    Credit sendah direct wallet of user using user type with no wallet
