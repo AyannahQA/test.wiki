@@ -15,7 +15,7 @@ This menu lets the user edit a registered user. Only admin accounts have the per
 
 ------
 
- Valid Parameters
+**Valid Parameters**
 
 1.   Admin user clicks the row of the selected Admin account to edit
 2.    Admin user clicks the row of the selected User account to edit
@@ -58,3 +58,49 @@ This menu lets the user edit a registered user. Only admin accounts have the per
 39.    Admin user cancelled "Edit" operation
 40.    Admin user deletes a user account
 41.    Admin user deletes one admin account
+
+**Invalid Parameters**
+
+1.    User click the "Update" button of the selected Admin account without editing any fields and log in the selected user
+2.    User click the "Update" button of the selected User account without editing any fields and log in the selected user
+3.    User left the "Name" field of Admin account blank
+4.    User left the "Name" field of User account blank
+5.    User left the "E-mail" of the Admin account blank
+6.    User edit email using existing email
+7.    User left the "E-mail" of the User account blank
+8.    User entered the wrong format of "E-mail" address for the Admin account
+9.    User entered the wrong format of "E-mail" addredd for the User account
+10.    User entered an "Email" address with whitespaces
+11.    User edit E-mail of Admin account with special characters with duplicate of "@" character
+12.    User edit E-mail of Admin account with an incomplete e-mail address
+13.    User edit E-mail of User account with an incomplete e-mail address
+14.    User successfully edit Password of Admin account with whitespaces
+15.    User successfully edit Password if User account with whitespaces
+16.    User successfully edit Password of Admin account with above the minimum Password characters allowed using whitespaces only. Then the user log in i the selected Admin account. 
+       (Minimum Password Characters: 8) (Above 8 characters)
+17.    User successfully edit Password of User account with above the minimun Password characters allowed and with whitespaces only. Then the user log in the selected Admin account.
+      (Minimum Password Characters: 8) (Above 8 characters)
+18.    User successfully edit Password of Admin account using special characters
+19.    User successfully edit Password of User account using special characters
+20.    User chose "Type" instead of "admin" or "user"
+21.    User edit fields using existing data but different "Type"
+22.    User edit fields using existing data with similar "Type"
+23.    User edit "Password" of Admin account with the below the minimum character allowed
+       (Minimum Password characters: 8)
+24.    User edit "Password" of User account with below the minimum character allowed
+       (Minimum Password characters: 8)
+25.    User successfully edit Password of Admin account with below the minimum Password characters allowed and with whitespaces only. Then the user log in the selected Admin account
+       (Minimum Password characters: 8) (User entered 5 whitespaces)
+26.    User successfully edit Password of Admin account with below thw minimum Password characters allowed and with whitespaces only. Then the user log in the selected User account
+       (Minimum Password characters: 8) )User entered 5 whitespaces)
+27.    User edit "Password" of Admin account with above the maximum characters allowed in login page
+       (Maximum Password characters on login page: 72) (User entered 255 characters)
+28.    User edit name using data with similar "Type"
+29.    User successfully edit Type of  Admin account into User account and entered a "Ancestor" that is not existing
+30.    User is able to change "Ancestor" name
+31.    User is able to change "Ancestor" name to the maximum length allowed(255 characters)
+32.    User successfully edit "Ancestor" name with special characters
+33.    User successfully edit "Ancestor" name with whitespaces only
+34.    User successfully edit "Ancestor" name with format sensitive and alphanumeric characters
+
+
