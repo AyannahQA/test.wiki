@@ -2,7 +2,7 @@
 
 ------
 
-This menu lets the user to add a new user to the list of registered users. Added users belong to two type of accounts; user account and admin account.
+This menu lets the user add a new user to the list of registered users. Added users belong to two type of accounts; user account and admin account.
 
 ------
 
