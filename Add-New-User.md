@@ -16,7 +16,7 @@ This menu lets the user to add a new user to the list of registered users. Added
 
 ------
 
- Valid Parameters
+ **Valid Parameters**
 
      1. Add new user (type: admin)
      2. Add new user with the maximum length of name (max length:255)
@@ -26,7 +26,7 @@ This menu lets the user to add a new user to the list of registered users. Added
      6. User entered special characters only on name field
      7. Add new user with whitespace only on "user" field
 
- Invalid Parameters
+ **Invalid Parameters**
 
      1. Add new user with empty fields
      2. Add new user with empty name
