@@ -32,7 +32,7 @@ This menu lets the admin account user to search for other registered users, both
 6.    Search user using existing date (created_at)
 7.    Search user using existing time (created_at)
 8.    Search user using existing date (updated_at)
-9.    Search user using exisitng time (updated_at)
+9.    Search user using existing time (updated_at)
 10.    Search user using special characters
 11.    Search user using mispelled name
 12.    Search user using white space
