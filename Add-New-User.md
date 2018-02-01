@@ -36,5 +36,13 @@ This menu lets the user to add a new user to the list of registered users. Added
      6. Add new user with special characters on email field
      7. User entered whitespace only on email field
      8. User entered invalid format of email
-  
+     9. Add new user with existing email
+    10. Add new user using the email of the deleted user
+    11. Add new user with empty password
+    12. Add new user with less than 8 characters password
+    13. Add new user with whitespaces only on password field
+    14. Add new user without selecting "Type"
+    15. Add new user with non existing email of distributor
+    16. Add new user without clicking the suggested email of distributor
+   
 ------
