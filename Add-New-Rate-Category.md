@@ -23,7 +23,7 @@ This menu lets the user add a new SKU Category. Also, allows user to add file un
 
 **Valid tests**
 
-1. Create new RAte Category without file input
+1. Create new Rate Category without file input
 
 2. Create new SKU Rate Category with file input using image
 
