@@ -15,7 +15,7 @@ This menu lets the user edit a registered user. Only admin accounts have the per
 
 ------
 
-**Valid Parameters**
+**Valid Tests**
 
 1.   Admin user clicks the row of the selected Admin account to edit
 2.    Admin user clicks the row of the selected User account to edit
@@ -59,7 +59,7 @@ This menu lets the user edit a registered user. Only admin accounts have the per
 40.    Admin user deletes a user account
 41.    Admin user deletes one admin account
 
-**Invalid Parameters**
+**Invalid Tests**
 
 1.    User click the "Update" button of the selected Admin account without editing any fields and log in the selected user
 2.    User click the "Update" button of the selected User account without editing any fields and log in the selected user
