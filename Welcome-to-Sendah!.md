@@ -12,6 +12,18 @@
 * Sendah Direct offers the best products online to help you earn that extra income faster, better. With our secure and reliable platform, you'll never have to worry about not maximizing your profits.
 ***
 
+## What does it do?
+
+* Telco Loads
+* Internet 
+* Online Game Pins
+* Health Card
+* Panaload
+
+
+***
+
+
 *  **Project Name**        : SD5 Dashboard(Local)
 *  **Name of Tester**      : Fatima, Jessa, Dech
 *  **URL**                 : http://192.168.8.202.9087/admin
